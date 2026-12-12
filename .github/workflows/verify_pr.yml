@@ -1,0 +1,56 @@
+name: Verify feed PR
+
+on:
+  pull_request:
+    paths:
+      - "feed.json"
+      - "scripts/**"
+      - ".github/workflows/verify_pr.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-feed-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Schema, duplicates and source links
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Require clinician verification audit table
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if ! printf '%s' "$PR_BODY" | grep -qF '## Clinician Verification Audit Table'; then
+            echo "::error::The pull request body must contain '## Clinician Verification Audit Table'." >&2
+            exit 1
+          fi
+          if ! printf '%s' "$PR_BODY" | grep -qF '| Feed location | Claim or number | Verbatim source quote | Source and section/page | URL | Status |'; then
+            echo "::error::The audit table must use the required six-column header." >&2
+            exit 1
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validator dependency
+        run: python -m pip install "jsonschema[format]>=4.22,<5"
+
+      - name: Validate feed and resolve sources
+        run: python scripts/validate_feed.py --check-links
+
+      - name: Remind clinician reviewer
+        if: success()
+        run: |
+          echo "Feed validation passed."
+          echo "A clinician must still review the Clinician Verification Audit Table before merging."

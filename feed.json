@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-12",
+  "daily_briefings": [
+    {
+      "id": "brief-2026-12-12-hit-4ts",
+      "date": "2026-12-12",
+      "topic": "Haemostasis & Thrombosis",
+      "title": "4Ts before PF4: a low score should redirect the differential",
+      "one_line_summary": "The BSH third edition keeps the 4Ts as the gate to HIT laboratory testing and emphasises alternative diagnoses when pretest probability is low.",
+      "pico": {
+        "population": "Adults with suspected heparin-induced thrombocytopenia",
+        "intervention": "Clinical 4Ts pretest probability assessment",
+        "comparison": "Unstructured clinical suspicion or immediate PF4 testing",
+        "outcome": "Appropriate HIT testing, non-heparin anticoagulation and avoidance of unnecessary treatment"
+      },
+      "evidence_summary": [
+        "The 4Ts score combines thrombocytopenia, timing of the platelet fall, thrombosis or other sequelae, and other possible causes; each domain scores 0 to 2.",
+        "A low 4Ts score has a high negative predictive value. The BSH third edition advises that HIT laboratory testing is not usually required at this pretest probability and that other causes should be sought.",
+        "A high score should be managed as suspected HIT while laboratory confirmation proceeds; do not delay therapeutic non-heparin anticoagulation when clinically indicated."
+      ],
+      "uk_applicability": "UK laboratories commonly provide PF4/heparin immunoassay with functional confirmation where appropriate. Use the local HIT pathway, document each 4Ts component, and review heparin exposure history including the previous 100 days.",
+      "nice_bsh_note": "BSH guideline for the diagnosis and management of heparin-induced thrombocytopenia, third edition (2024). NICE does not publish a separate HIT pretest pathway.",
+      "clinical_bottom_line": "Score the 4Ts before ordering PF4. A low score should prompt a search for sepsis, DIC, drugs or other causes rather than empirical HIT treatment.",
+      "source": {
+        "type": "guideline",
+        "title": "BSH guideline: diagnosis and management of heparin-induced thrombocytopenia, third edition",
+        "citation": "Arachchillage DJ, Thachil J, Anderson JAM, et al. Br J Haematol 2024;204:459-475.",
+        "doi": "10.1111/bjh.19180",
+        "url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-heparin-induced-thrombocytopenia-third-edition",
+        "published": "2023-12-28"
+      },
+      "youtube_video_id": null
+    },
+    {
+      "id": "brief-2026-12-11-caplacizumab-ttp",
+      "date": "2026-12-11",
+      "topic": "Haemostasis & Thrombosis",
+      "title": "Caplacizumab in acquired TTP: adjunctive benefit, not a replacement for plasma exchange",
+      "one_line_summary": "HERCULES showed fewer TTP-related deaths, recurrences or major thromboembolic events when caplacizumab was added to plasma exchange and immunosuppression.",
+      "pico": {
+        "population": "Adults with acquired thrombotic thrombocytopenic purpura receiving plasma exchange",
+        "intervention": "Caplacizumab plus standard plasma exchange and immunosuppression",
+        "comparison": "Placebo plus standard plasma exchange and immunosuppression",
+        "outcome": "Time to platelet count normalisation and composite TTP-related death, recurrence or major thromboembolism"
+      },
+      "evidence_summary": [
+        "HERCULES randomised 145 patients with acquired TTP to caplacizumab or placebo during plasma exchange and for 30 days thereafter.",
+        "The composite of TTP-related death, recurrence of TTP or a major thromboembolic event during treatment occurred in 12% with caplacizumab versus 49% with placebo.",
+        "Median time to platelet count normalisation was 2.69 days with caplacizumab versus 2.88 days with placebo; the trial was designed around plasma exchange and immunosuppression, not caplacizumab monotherapy."
+      ],
+      "uk_applicability": "Use caplacizumab only within a specialist TTP pathway and in line with current NHS commissioning. Plasma exchange and immunosuppression remain essential; do not delay them while arranging caplacizumab.",
+      "nice_bsh_note": "Interpret alongside current BSH thrombotic thrombocytopenic purpura guidance and local commissioning. Product access and eligibility vary across the UK.",
+      "clinical_bottom_line": "Caplacizumab reduces TTP-related death, recurrence and major thromboembolism when added to standard therapy, but it is adjunctive and must not replace urgent plasma exchange.",
+      "source": {
+        "type": "rct",
+        "title": "Caplacizumab treatment for acquired thrombotic thrombocytopenic purpura (HERCULES)",
+        "citation": "Scully M, Cataland SR, Peyvandi F, et al. N Engl J Med 2019;380:335-346.",
+        "doi": "10.1056/NEJMoa1806311",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30625070/",
+        "published": "2019-01-24"
+      },
+      "youtube_video_id": null
+    },
+    {
+      "id": "brief-2026-12-10-irradiated-components",
+      "date": "2026-12-10",
+      "topic": "Transfusion Medicine",
+      "title": "Irradiated components are targeted, not universal",
+      "one_line_summary": "Irradiation prevents transfusion-associated graft-versus-host disease in defined risk groups; it is not indicated for every patient with a haematological diagnosis.",
+      "pico": {
+        "population": "Patients receiving cellular blood components",
+        "intervention": "Irradiated red cells, platelets or whole blood where a defined risk of transfusion-associated graft-versus-host disease exists",
+        "comparison": "Non-irradiated cellular components",
+        "outcome": "Prevention of transfusion-associated graft-versus-host disease"
+      },
+      "evidence_summary": [
+        "The BSH guideline defines the clinical situations in which irradiated cellular blood components are indicated to prevent transfusion-associated graft-versus-host disease.",
+        "Recognised indications include Hodgkin lymphoma, purine analogue therapy, haemopoietic stem cell transplantation or collection, and intrauterine transfusion with subsequent neonatal exposure; duration depends on the clinical context.",
+        "Leucodepletion does not replace irradiation when irradiation is indicated. Requesting teams should document the indication so that the transfusion laboratory can select the correct component."
+      ],
+      "uk_applicability": "NHS Blood and Transplant and hospital transfusion laboratories supply irradiated components against defined indications. Check the current BSH guideline and local transfusion policy rather than applying irradiation broadly to all haematology inpatients.",
+      "nice_bsh_note": "BSH guidelines on the use of irradiated blood components (2020). SHOT continues to report transfusion-associated graft-versus-host disease as a preventable transfusion hazard.",
+      "clinical_bottom_line": "Ask whether the patient has a defined BSH indication for irradiation. If not, do not request it routinely; if yes, document the indication and expected duration.",
+      "source": {
+        "type": "guideline",
+        "title": "BSH guidelines on the use of irradiated blood components",
+        "citation": "British Society for Haematology. Guidelines on the use of irradiated blood components. 2020.",
+        "doi": null,
+        "url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-use-of-irradiated-blood-components",
+        "published": "2020-10-09"
+      },
+      "youtube_video_id": null
+    },
+    {
+      "id": "brief-2026-12-09-viale-a",
+      "date": "2026-12-09",
+      "topic": "Myeloid Malignancy",
+      "title": "VIALE-A: venetoclax plus azacitidine changes the unfit AML benchmark",
+      "one_line_summary": "In previously untreated AML unsuitable for intensive chemotherapy, venetoclax plus azacitidine improved overall survival and composite complete remission versus azacitidine alone.",
+      "pico": {
+        "population": "Adults with previously untreated acute myeloid leukaemia ineligible for intensive chemotherapy",
+        "intervention": "Venetoclax plus azacitidine",
+        "comparison": "Placebo plus azacitidine",
+        "outcome": "Overall survival and composite complete remission"
+      },
+      "evidence_summary": [
+        "VIALE-A randomised 431 patients who were ineligible for standard intensive induction because of age or coexisting conditions.",
+        "Median overall survival was 14.7 months with venetoclax plus azacitidine versus 9.6 months with azacitidine alone (hazard ratio 0.66).",
+        "Composite complete remission was 66.4% versus 28.3%. The regimen requires attention to tumour lysis risk, CYP3A interactions and prolonged cytopenias in practice."
+      ],
+      "uk_applicability": "Use after MDT assessment of fitness, patient preference and current NICE/NHS access. Confirm the local AML protocol for venetoclax dose ramp, azole interactions and tumour lysis prophylaxis.",
+      "nice_bsh_note": "NICE technology appraisal and BSH acute myeloid leukaemia guidance apply. Check the current NHS commissioning position before prescribing.",
+      "clinical_bottom_line": "For an unfit patient with newly diagnosed AML, venetoclax plus azacitidine is a survival-improving option when NICE criteria and local pathway requirements are met.",
+      "source": {
+        "type": "rct",
+        "title": "Azacitidine and venetoclax in previously untreated acute myeloid leukemia (VIALE-A)",
+        "citation": "DiNardo CD, Jonas BA, Pullarkat V, et al. N Engl J Med 2020;383:617-629.",
+        "doi": "10.1056/NEJMoa2012971",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32786187/",
+        "published": "2020-08-13"
+      },
+      "youtube_video_id": null
+    },
+    {
+      "id": "brief-2026-12-08-elevate-tn",
+      "date": "2026-12-08",
+      "topic": "Lymphoid Malignancy",
+      "title": "ELEVATE-TN at six years: durable acalabrutinib benefit in treatment-naive CLL",
+      "one_line_summary": "Long-term follow-up confirms superior progression-free and overall survival with acalabrutinib-based therapy versus chlorambucil plus obinutuzumab in older or less-fit patients with CLL.",
+      "pico": {
+        "population": "Adults with previously untreated chronic lymphocytic leukaemia who were older or had coexisting conditions",
+        "intervention": "Acalabrutinib with or without obinutuzumab",
+        "comparison": "Chlorambucil plus obinutuzumab",
+        "outcome": "Progression-free survival and overall survival"
+      },
+      "evidence_summary": [
+        "ELEVATE-TN randomised 535 patients to acalabrutinib plus obinutuzumab, acalabrutinib monotherapy, or chlorambucil plus obinutuzumab.",
+        "At a median follow-up of 74.5 months, median progression-free survival was not reached in either acalabrutinib arm versus 27.8 months with chlorambucil plus obinutuzumab.",
+        "Estimated 72-month progression-free survival was 78.0% with acalabrutinib plus obinutuzumab, 61.5% with acalabrutinib alone and 17.2% with chlorambucil plus obinutuzumab; overall survival also favoured the combination."
+      ],
+      "uk_applicability": "Acalabrutinib is a first-line option within current NICE and NHS arrangements. Choose between monotherapy and combination therapy using comorbidities, bleeding and infection risk, patient preference and local treatment sequencing.",
+      "nice_bsh_note": "NICE CLL guidance and current BSH/NCRI pathway apply. Confirm availability and commissioning before treatment selection.",
+      "clinical_bottom_line": "For an older or less-fit patient with treatment-naive CLL, acalabrutinib-based therapy has durable long-term benefit over chlorambucil-obinutuzumab; individualise the addition of obinutuzumab.",
+      "source": {
+        "type": "rct",
+        "title": "Acalabrutinib-obinutuzumab improves survival versus chemoimmunotherapy in treatment-naive CLL: 6-year follow-up of ELEVATE-TN",
+        "citation": "Sharman JP, Egyed M, Jurczak W, et al. Blood 2025;146:1276-1285.",
+        "doi": "10.1182/blood.2024024476",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12824692/",
+        "published": "2025-04-11"
+      },
+      "youtube_video_id": null
+    }
+  ],
+  "exam_questions": [
+    {
+      "id": "sba-2026-12-12-hit",
+      "domain": "Haemostasis and Thrombosis",
+      "exam_level": "FRCPath Part 1",
+      "stem": "A 68-year-old man develops thrombocytopenia on day 6 of unfractionated heparin. His platelet count has fallen from 250 to 90 x10^9/L. He has a new popliteal deep vein thrombosis and no other cause for thrombocytopenia is apparent. His 4Ts score is 7. What is the most appropriate immediate action?",
+      "options": [
+        "Stop all heparin and start therapeutic non-heparin anticoagulation unless contraindicated",
+        "Continue heparin and await a PF4/heparin immunoassay",
+        "Transfuse platelets to maintain a count above 50 x10^9/L",
+        "Start warfarin alone and stop heparin",
+        "Give protamine and observe without changing anticoagulation"
+      ],
+      "correct_option_index": 0,
+      "explanation": "A score of 7 is high probability. Treat as suspected HIT: stop all heparin, including flushes, and start a therapeutic non-heparin anticoagulant unless bleeding or another contraindication dominates. Platelet transfusion is generally avoided in HIT unless there is bleeding or a procedure requires it, because it may add thrombotic risk. Warfarin alone is inappropriate in acute HIT.",
+      "source_url": "https://b-s-h.org.uk/guidelines/guidelines/diagnosis-and-management-of-heparin-induced-thrombocytopenia-third-edition",
+      "source_citation": "BSH guideline: diagnosis and management of heparin-induced thrombocytopenia, third edition (2024)."
+    },
+    {
+      "id": "sba-2026-12-11-caplacizumab",
+      "domain": "Haemostasis and Thrombosis",
+      "exam_level": "FRCPath Part 2",
+      "stem": "Which statement best summarises the HERCULES trial of caplacizumab in acquired thrombotic thrombocytopenic purpura?",
+      "options": [
+        "Caplacizumab reduced the composite of TTP-related death, recurrence or major thromboembolism from 49% to 12%",
+        "Caplacizumab replaced plasma exchange as the primary treatment",
+        "Caplacizumab improved survival only in patients who did not receive corticosteroids",
+        "Caplacizumab had no effect on recurrence after plasma exchange stopped",
+        "Caplacizumab normalised ADAMTS13 activity faster than plasma exchange but did not affect clinical outcomes"
+      ],
+      "correct_option_index": 0,
+      "explanation": "HERCULES added caplacizumab or placebo to plasma exchange and immunosuppression. The composite of TTP-related death, recurrence or major thromboembolic event during treatment occurred in 12% versus 49%. Caplacizumab is adjunctive; plasma exchange and immunosuppression remain central to acute management.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/30625070/",
+      "source_citation": "Scully M, et al. N Engl J Med 2019;380:335-346."
+    },
+    {
+      "id": "sba-2026-12-10-irradiated",
+      "domain": "Transfusion Medicine",
+      "exam_level": "FRCPath Part 1",
+      "stem": "Which patient has a recognised BSH indication for irradiated cellular blood components?",
+      "options": [
+        "A patient with newly diagnosed Hodgkin lymphoma",
+        "A patient with iron deficiency anaemia and no other diagnosis",
+        "A patient with immune thrombocytopenia receiving intravenous immunoglobulin",
+        "A patient with myeloma receiving lenalidomide",
+        "A patient with an unprovoked pulmonary embolism taking apixaban"
+      ],
+      "correct_option_index": 0,
+      "explanation": "Hodgkin lymphoma is a recognised BSH indication for irradiated cellular components to prevent transfusion-associated graft-versus-host disease. Irradiation is targeted to defined risk groups and is not routine for every haematology patient. Leucodepletion does not substitute when irradiation is indicated.",
+      "source_url": "https://b-s-h.org.uk/guidelines/guidelines/guidelines-on-the-use-of-irradiated-blood-components",
+      "source_citation": "BSH guidelines on the use of irradiated blood components (2020)."
+    },
+    {
+      "id": "sba-2026-12-09-viale-a",
+      "domain": "Myeloid Malignancy",
+      "exam_level": "FRCPath Part 1",
+      "stem": "In the VIALE-A trial of previously untreated AML in patients ineligible for intensive chemotherapy, what was the median overall survival with venetoclax plus azacitidine compared with azacitidine alone?",
+      "options": [
+        "14.7 months versus 9.6 months",
+        "9.6 months versus 14.7 months",
+        "20.5 months versus 14.7 months",
+        "14.7 months versus 20.5 months",
+        "24.0 months versus 12.0 months"
+      ],
+      "correct_option_index": 0,
+      "explanation": "VIALE-A reported median overall survival of 14.7 months with venetoclax plus azacitidine and 9.6 months with azacitidine alone, with a hazard ratio for death of 0.66. Composite complete remission was also higher at 66.4% versus 28.3%.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/32786187/",
+      "source_citation": "DiNardo CD, et al. N Engl J Med 2020;383:617-629."
+    },
+    {
+      "id": "sba-2026-12-08-elevate-tn",
+      "domain": "Lymphoid Malignancy",
+      "exam_level": "FRCPath Part 2",
+      "stem": "In the 6-year follow-up of ELEVATE-TN, what were the estimated 72-month progression-free survival rates for acalabrutinib plus obinutuzumab versus chlorambucil plus obinutuzumab?",
+      "options": [
+        "78.0% versus 17.2%",
+        "61.5% versus 27.8%",
+        "17.2% versus 78.0%",
+        "27.8% versus 61.5%",
+        "83.9% versus 74.7%"
+      ],
+      "correct_option_index": 0,
+      "explanation": "At a median follow-up of 74.5 months, estimated 72-month progression-free survival was 78.0% with acalabrutinib plus obinutuzumab, 61.5% with acalabrutinib monotherapy and 17.2% with chlorambucil plus obinutuzumab. The 83.9% versus 74.7% figures in the paper refer to estimated 72-month overall survival, not progression-free survival.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12824692/",
+      "source_citation": "Sharman JP, et al. Blood 2025;146:1276-1285."
+    }
+  ]
+}
